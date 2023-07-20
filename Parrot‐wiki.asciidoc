@@ -4,10 +4,3 @@
 ### Parrot-Tools
 
    MPY
-
-### DONATE
-----
-ETH:0x5C0ef2EFF952Dd571D1Fc9Cf16b7bD0e74dd7a2c
-
-----
-ETH[https://metamask.app.link/send/0x5C0ef2EFF952Dd571D1Fc9Cf16b7bD0e74dd7a2c]
